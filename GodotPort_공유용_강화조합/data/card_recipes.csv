@@ -1,0 +1,2 @@
+recipe_id,material_card_ids,result_card_id,consume_materials,result_upgrade_level
+TEMP_STRIKE_GUARD,TEMP_STRIKE|TEMP_GUARD,TEMP_HEAL,true,0

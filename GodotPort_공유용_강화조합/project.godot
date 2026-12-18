@@ -1,0 +1,10 @@
+; Minimal Godot 4 project shell for the UI-independent game logic port.
+config_version=5
+
+[application]
+config/name="DeckbuildingHero Logic Port"
+run/main_scene=""
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"

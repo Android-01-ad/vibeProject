@@ -1,0 +1,7 @@
+id,name,description,tier,type,cost,target,effect,value,equipment_dependency,conversion_group,equipment_slot
+TEMP_STRIKE,연습 타격,적에게 임시 피해를 줍니다,lower,combat,1,enemy,damage,6,,weapon_strike,
+TEMP_GUARD,연습 방어,이번 턴 방어력을 얻습니다,lower,combat,1,self,defend,5,,
+TEMP_HEAL,응급 회복,체력을 임시 회복합니다,lower,special,1,self,heal,4,,
+TEMP_EXPLORE,바위 조사,탐험 카드로 바위와 상호작용합니다,lower,exploration,1,obstacle,interact,5,,
+TEMP_WEAPON,연습용 검,임시 무기 예시,upper,special,0,none,damage,2,,,weapon
+TEMP_BLADE_STRIKE,검날 강타,임시 무기 장착 변환 카드,lower,combat,1,enemy,damage,7,,weapon_strike,
